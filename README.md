@@ -10,11 +10,10 @@
 
 ---
 
-## // IDENTITY
+## about me
 
 ```txt
 NAME: DXIO
-STATUS: ACTIVE
 ROLE: Student / Developer
 STACK: Python • JavaScript • CSS • JSON
-STYLE: minimal / precise / low noise
+STYLE: minimal / precise

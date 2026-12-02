@@ -20,7 +20,7 @@ NAME    : DXIO
 ROLE    : Student / Developer
 STACK   : Python · JavaScript · CSS · Rust
 STYLE   : minimal / precise
-STATUS  : online — building something
+
 ```
 
 <br/>

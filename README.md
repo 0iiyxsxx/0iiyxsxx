@@ -15,5 +15,5 @@
 ```txt
 NAME: DXIO
 ROLE: Student / Developer
-STACK: Python • JavaScript • CSS • JSON
+STACK: Python • JavaScript • CSS • JSON • Rust • Git
 STYLE: minimal / precise

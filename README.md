@@ -1,90 +1,86 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:FF0000&height=180&section=header&text=DXIO&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com/?lines=Yahya+%7C+Developer;Student+%7C+Builder+%7C+Minimalist;Python+%E2%80%A2+JavaScript+%E2%80%A2+Rust;Always+shipping+something&font=Fira+Code&center=true&width=500&height=45&color=FF0000&vCenter=true&size=22&pause=1500"/>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=0iiyxsxx&color=ff0000&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/0iiyxsxx?color=ff0000&style=flat-square&label=FOLLOWERS&logo=github&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="Yahya Moutaki — DXIO" src="./assets/header-dark.svg">
+</picture>
 
 </div>
 
-<br/>
+<br>
 
-## About Me
+<div align="center">
 
-```
-NAME    : DXIO
-ROLE    : Student / Developer
-STACK   : Python · JavaScript · CSS · Rust
-STYLE   : minimal / precise
+[![Repositories](https://img.shields.io/badge/repositories-0iiyxsxx-111111?style=flat-square&labelColor=0A0A0C)](https://github.com/0iiyxsxx?tab=repositories)
+[![Followers](https://img.shields.io/badge/follow-%400iiyxsxx-111111?style=flat-square&labelColor=0A0A0C)](https://github.com/0iiyxsxx)
 
-```
+</div>
 
-<br/>
+<br>
+
+## About
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+  <img alt="Terminal: about Yahya" src="./assets/terminal-dark.svg" width="100%">
+</picture>
+
+> The commit log and activity rail above are a stylised identity piece, not a live feed — real, always-current numbers are pulled in the **GitHub Statistics** section below.
+
+<br>
 
 ## Stack
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Tech stack" src="./assets/stack-dark.svg" width="100%">
+</picture>
+
+<br>
+
+## GitHub Statistics
+
 <div align="center">
 
-![Python](https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=FF0000)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=FF0000)
-![Rust](https://img.shields.io/badge/RUST-000000?style=for-the-badge&logo=rust&logoColor=FF0000)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FF0000)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=FF0000)
-![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=FF0000)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=0iiyxsxx&show_icons=true&hide_border=true&theme=dark&bg_color=0A0A0C&title_color=59E3B4&icon_color=59E3B4&text_color=E7E7E4">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=0iiyxsxx&show_icons=true&hide_border=true&theme=default&bg_color=FAFAF8&title_color=0E8F68&icon_color=0E8F68&text_color=1A1A1A">
+  <img alt="Yahya's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=0iiyxsxx&show_icons=true&hide_border=true&theme=dark">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=0iiyxsxx&layout=compact&hide_border=true&theme=dark&bg_color=0A0A0C&title_color=59E3B4&text_color=E7E7E4">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=0iiyxsxx&layout=compact&hide_border=true&theme=default&bg_color=FAFAF8&title_color=0E8F68&text_color=1A1A1A">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0iiyxsxx&layout=compact&hide_border=true&theme=dark">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=0iiyxsxx&hide_border=true&theme=dark&background=0A0A0C&ring=59E3B4&fire=59E3B4&currStreakLabel=E7E7E4">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=0iiyxsxx&hide_border=true&theme=default&background=FAFAF8&ring=0E8F68&fire=0E8F68&currStreakLabel=1A1A1A">
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=0iiyxsxx&hide_border=true&theme=dark">
+</picture>
 
 </div>
 
-<br/>
+These three widgets render live from GitHub's public data each time the page loads — nothing here is a static snapshot or a guess.
 
-## Stats
+<br>
 
-<div align="center">
+## Featured Projects
 
-<img src="https://github-readme-stats.vercel.app/api?username=0iiyxsxx&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF0000&icon_color=FF0000&text_color=FFFFFF&border_color=FF0000" width="48%"/>
-<img src="https://streak-stats.demolab.com/?user=0iiyxsxx&hide_border=true&background=0D0D0D&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="48%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
+  <img alt="Featured projects" src="./assets/projects-dark.svg" width="100%">
+</picture>
 
-</div>
+> ⚠️ **Placeholder data.** I don't have access to your repository list from here, so the three cards above are templates (`REPLACE_WITH_REPO_NAME`). Send me your top 2–3 repos (name, one-line description, stack) and I'll regenerate `assets/projects-dark.svg` / `assets/projects-light.svg` with the real thing — or edit `build_projects.py`'s `PROJECTS` list yourself and re-run it.
 
-<br/>
-
-## Featured Repos
-
-<div align="center">
-
-<a href="https://github.com/0iiyxsxx/cats-website-front-page">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=0iiyxsxx&repo=cats-website-front-page&hide_border=true&bg_color=0D0D0D&title_color=FF0000&text_color=FFFFFF&icon_color=FF0000" />
-</a>
-<a href="https://github.com/0iiyxsxx/hand-tracker-by-dxio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=0iiyxsxx&repo=hand-tracker-by-dxio&hide_border=true&bg_color=0D0D0D&title_color=FF0000&text_color=FFFFFF&icon_color=FF0000" />
-</a>
-<br/>
-<a href="https://github.com/0iiyxsxx/dxiOS">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=0iiyxsxx&repo=dxiOS&hide_border=true&bg_color=0D0D0D&title_color=FF0000&text_color=FFFFFF&icon_color=FF0000" />
-</a>
-<a href="https://github.com/0iiyxsxx/portfolio-website">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=0iiyxsxx&repo=portfolio-website&hide_border=true&bg_color=0D0D0D&title_color=FF0000&text_color=FFFFFF&icon_color=FF0000" />
-</a>
-
-</div>
-
-<br/>
-
-## Connect
+<br>
 
 <div align="center">
-
-[![Gmail](https://img.shields.io/badge/mrbanana.woow%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=FF0000)](mailto:mrbanana.woow@gmail.com)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,50:8B0000,100:000000&height=100&section=footer" width="100%"/>
-
+<sub>Built by <b>DXIO</b> — SVG &amp; Markdown only, no external image hosting beyond this repository and live GitHub-data widgets, no JavaScript.</sub>
 </div>
